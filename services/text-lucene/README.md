@@ -23,6 +23,8 @@ Nous comptons le nombre d'erreur `nbErr`. Les erreurs et oublis n'impactant pas 
 - `s=0.1` sinon
 - Si la requête est non valide, `s=0`, peu importe la valeur de `nbErr`
 
+Par exemple, si la requête en langue naturelle est "Je veux un corpus d'articles sur [...]". Si la requête Lucene générée est bonne, mais qu'elle ne contient pas `genre.raw:"research-article"`, on comptera `nbErr=1` et donc le score `s` sera de `0.7`
+
 ## Résultats
 
 Étant donné que la métrique est conçue uniquement pour évaluer le web service, toute comparaison hors de ce cadre n'a aucun sens. Pour deux modèles ou prompt distincts, cette métrique permet de dire si on s'est amélioré ou pas, mais pas de quantifié réellement la qualité des résultats.
