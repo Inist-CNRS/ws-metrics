@@ -9,7 +9,7 @@ python eval_model.py < corpus.jsonl
 
 ## Données
 
-Le corpus a été généré par LLM et vérifié à la mano. Il est constitué de 110 requêtes distinctes, en language naturelle. Différentes languages sont testées (Anglais, Français, Italien, Espagnol, Allemand)
+Le corpus a été généré par LLM et vérifié à la main. Il est constitué de 110 requêtes distinctes, en language naturelle. Différentes languages sont testées (Anglais, Français, Italien, Espagnol, Allemand)
 Le corpus sera prochainement disponible sur Ortolang.
 
 ## Création d'une métrique personnalisée
