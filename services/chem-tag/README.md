@@ -13,4 +13,4 @@ Rappel = 0.9195
 F1-Score = 0.9180
 
 ## Script d'évaluation
-Le script d'évaluation utilisé est accessible [ici](https://github.com/Inist-CNRS/ws-metrics/tree/main/services/chemTag).
+Le script d'évaluation utilisé est accessible [ici](https://github.com/Inist-CNRS/ws-metrics/blob/main/services/chem-tag/evaluation_chemTag.py).
