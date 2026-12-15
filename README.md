@@ -75,5 +75,4 @@ Chaque web service a son propre dossier dans [`services/`](services/), avec un R
 | Élément | Rôle |
 |---|---|
 | `evaluation-scripts/` | Le ou les scripts qui interrogent le service, comparent ses réponses aux données de référence et calculent les métriques. |
-| `results/` | Les résultats obtenus (scores, fichiers de sortie). |
 | `README.md` | La documentation propre au service : origine du corpus, choix d'évaluation, lecture des résultats. |
