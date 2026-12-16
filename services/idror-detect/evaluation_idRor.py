@@ -1,5 +1,6 @@
 import pandas as pd
 import requests
+import sys
 
 
 def ws_affiliation(affiliation):
@@ -64,9 +65,9 @@ def evaluate(tsv_path, sep="\t"):
     print(f"F-mesure  : {f1:.4f}")
 
     print(df)
-    df.to_csv("evaluation_results.tsv", sep="\t", index=False)
+    #df.to_csv("corpus_idror-detect_results.tsv", sep="\t", index=False)
     return df
 
 
 if __name__ == "__main__":
-    evaluate("corpus.tsv") # à modifier selon le nom du fichier à évaluer
+    evaluate(sys.argv[1])
