@@ -65,7 +65,7 @@ def evaluate(tsv_path, sep="\t"):
     print(f"F-mesure  : {f1:.4f}")
 
     print(df)
-    #df.to_csv("corpus_idror-detect_results.tsv", sep="\t", index=False)
+    #df.to_csv("corpus_idRorDetect_results.tsv", sep="\t", index=False)
     return df
 
 
